@@ -1,0 +1,11 @@
+{
+  "name": "edex-nova-ai-assistant",
+  "version": "1.2.2",
+  "private": true,
+  "description": "AI Assistant plugin for eDEX-Nova: OpenAI-compatible APIs, Ollama and LM Studio.",
+  "license": "GPL-3.0",
+  "author": "eDEX-Nova",
+  "scripts": {
+    "check": "node scripts/check.js"
+  }
+}
